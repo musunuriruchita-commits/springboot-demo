@@ -10,6 +10,7 @@ A collection of beginner Spring Boot projects built with Java and Gradle.
 
 ## Projects
 - **Hello World**: a REST controller that returns "Hello, World!" at `/`
+- - **Welcome Service**: a controller and service layer that returns a welcome message at `/welcome`
 
 ## How to Run
 1. Clone the repository
